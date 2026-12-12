@@ -1,0 +1,11 @@
+{
+    "remote.SSH.remotePlatform": {
+        "jetson1@172.17.30.70": "linux"
+    },
+    "remote.autoForwardPortsSource": "hybrid",
+    "workbench.colorTheme": "Tomorrow Night Blue",
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "window.autoDetectColorScheme": false
+}
